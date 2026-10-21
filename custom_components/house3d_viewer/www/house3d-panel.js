@@ -7,12 +7,11 @@
 // Clicking a marker opens Home Assistant's native more-info dialog.
 // A floor switcher lets the user pick between the configured floors.
 
-// unpkg serves three.js's examples/jsm modules with a bare "three" import
-// internally, which the browser can't resolve without an import map. esm.sh
-// rewrites those internal imports to resolved URLs, so use that instead.
-import * as THREE from "https://esm.sh/three@0.160.0";
-import { STLLoader } from "https://esm.sh/three@0.160.0/examples/jsm/loaders/STLLoader.js";
-import { OrbitControls } from "https://esm.sh/three@0.160.0/examples/jsm/controls/OrbitControls.js";
+// three.js (r160) with STLLoader and OrbitControls is bundled locally in
+// vendor/three-bundle.js (see vendor/THREE-LICENSE.txt), so the panel works
+// without internet access and does not run code from a third-party host.
+import * as THREE from "./vendor/three-bundle.js";
+import { STLLoader, OrbitControls } from "./vendor/three-bundle.js";
 
 const FALLBACK_COLOR = "#9e9e9e";
 
