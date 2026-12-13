@@ -1,5 +1,7 @@
 # 3D House Viewer
 
+![Marketplace – Default](https://img.shields.io/badge/Marketplace-Default-41BDF5.svg)
+
 [![Open your Home Assistant instance and open this repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=benchieb-debug&repository=3D-House-Viewer&category=integration)
 
 📖 **Illustrated installation guide:** [English](docs/INSTALLATION.md) · [Deutsch](docs/INSTALLATION.de.md)
@@ -33,14 +35,20 @@ clickable, color-coded markers inside it.
 
 ## Installation
 
-### Via HACS (recommended)
+### Via the Marketplace (recommended, Home Assistant 2026.11 or newer)
 
-1. Click the button at the top of this page — it opens this repository in your
-   Home Assistant instance inside HACS. *(Or: HACS → ⋮ → **Custom repositories**
-   → add `https://github.com/benchieb-debug/3D-House-Viewer` with type
-   **Integration**.)*
-2. Click **Download** (called *Install* in older HACS versions) for
-   "3D House Viewer".
+1. In Home Assistant open **Settings → Marketplace** and search for
+   "3D House Viewer". *(Or click the **Open in HACS** button at the top of this
+   page, which still works.)*
+2. Click **Download**.
+3. Restart Home Assistant.
+
+### Home Assistant before 2026.11
+
+1. Click the button at the top of this page, or open **HACS** and search for
+   "3D House Viewer". *(If it is not listed: HACS → ⋮ → **Custom repositories**
+   → add `https://github.com/benchieb-debug/3D-House-Viewer` with type **Integration**.)*
+2. Click **Download** (called *Install* in older HACS versions).
 3. Restart Home Assistant.
 
 ### Manual
@@ -195,12 +203,21 @@ bereitgestellt (App Store).
 
 ## Installation
 
-### Über HACS (Custom Repository)
+### Über den Marketplace (empfohlen, ab Home Assistant 2026.11)
 
-1. HACS → Integrationen → ⋮ → *Benutzerdefinierte Repositories*
-2. Repository-URL dieses Projekts eintragen, Kategorie *Integration*
-3. "3D House Viewer" installieren
-4. Home Assistant neu starten
+1. In Home Assistant **Einstellungen → Marketplace** öffnen und nach
+   "3D House Viewer" suchen (oder den **Open in HACS**-Button ganz oben auf
+   dieser Seite nutzen, er funktioniert weiterhin)
+2. Auf **Herunterladen** klicken
+3. Home Assistant neu starten
+
+### Home Assistant vor 2026.11
+
+1. Den Button ganz oben nutzen oder **HACS** öffnen und nach
+   "3D House Viewer" suchen. Falls nicht gelistet: HACS → ⋮ →
+   *Benutzerdefinierte Repositories* → `https://github.com/benchieb-debug/3D-House-Viewer` mit Typ *Integration* eintragen
+2. "3D House Viewer" herunterladen
+3. Home Assistant neu starten
 
 ### Manuell
 

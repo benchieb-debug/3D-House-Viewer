@@ -20,8 +20,9 @@ sensor markers in Home Assistant. All screenshots of the panel use sample data
 
 ## What you need
 
-- **Home Assistant 2024.7.0 or newer**, and either [HACS](https://hacs.xyz)
-  (recommended) or file access to your `/config` folder.
+- **Home Assistant 2024.7.0 or newer**, and either the
+  Marketplace (built in since 2026.11, [HACS](https://hacs.xyz) before that) or
+  file access to your `/config` folder.
 - **One STL file per floor** of your home, plus **one positions JSON file per
   floor** (it stores where your sensors sit in the model).
 - The **Scan 3D** iOS app (App Store) creates exactly these files from a room
@@ -29,19 +30,24 @@ sensor markers in Home Assistant. All screenshots of the panel use sample data
 
 ## Step 1 – Install the integration
 
-### With HACS (recommended)
+### Via the Marketplace (recommended, Home Assistant 2026.11 or newer)
 
-1. Click this button. It opens the repository in your Home Assistant instance,
-   inside HACS:
+1. In Home Assistant open **Settings → Marketplace** and search for
+   "3D House Viewer". Alternatively, this button opens the repository directly:
 
    [![Open your Home Assistant instance and open this repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=benchieb-debug&repository=3D-House-Viewer&category=integration)
 
-   *Prefer to do it by hand?* In Home Assistant open **HACS**, click the **⋮**
-   menu at the top right, choose **Custom repositories**, enter
-   `https://github.com/benchieb-debug/3D-House-Viewer`, select the type
-   **Integration** and click **Add**. Then search HACS for "3D House Viewer".
-2. Click **Download** (older HACS versions call it *Install*) and confirm.
+2. Click **Download** and confirm.
 3. **Restart Home Assistant** (*Settings → System → Restart*).
+
+### Home Assistant before 2026.11
+
+1. Click the button above, or open **HACS** and search for "3D House Viewer".
+   If it is not listed: **⋮** menu → **Custom repositories**, enter
+   `https://github.com/benchieb-debug/3D-House-Viewer`, select the type
+   **Integration** and click **Add**.
+2. Click **Download** (older HACS versions call it *Install*) and confirm.
+3. **Restart Home Assistant**.
 
 ### Manual installation
 

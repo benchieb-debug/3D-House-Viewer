@@ -21,8 +21,9 @@ Demo-Entities).
 
 ## Was du brauchst
 
-- **Home Assistant 2024.7.0 oder neuer** sowie entweder [HACS](https://hacs.xyz)
-  (empfohlen) oder Dateizugriff auf deinen `/config`-Ordner.
+- **Home Assistant 2024.7.0 oder neuer** sowie entweder den
+  Marketplace (ab 2026.11 eingebaut, davor [HACS](https://hacs.xyz)) oder
+  Dateizugriff auf deinen `/config`-Ordner.
 - **Eine STL-Datei pro Etage** deines Hauses und **eine Positions-JSON-Datei
   pro Etage** (darin steht, wo deine Sensoren im Modell sitzen).
 - Die iOS-App **Scan 3D** (App Store) erzeugt genau diese Dateien aus einem
@@ -31,21 +32,26 @@ Demo-Entities).
 
 ## Schritt 1 – Integration installieren
 
-### Mit HACS (empfohlen)
+### Über den Marketplace (empfohlen, ab Home Assistant 2026.11)
 
-1. Klicke auf diesen Button. Er öffnet das Repository in deiner Home-Assistant-
-   Instanz, innerhalb von HACS:
+1. Öffne in Home Assistant **Einstellungen → Marketplace** und suche nach
+   "3D House Viewer". Alternativ öffnet dieser Button das Repository direkt:
 
    [![Open your Home Assistant instance and open this repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=benchieb-debug&repository=3D-House-Viewer&category=integration)
 
-   *Lieber von Hand?* Öffne in Home Assistant **HACS**, klicke oben rechts auf
-   das **⋮**-Menü, wähle **Benutzerdefinierte Repositories**, trage
+2. Klicke auf **Herunterladen** und bestätige.
+3. **Starte Home Assistant neu** (*Einstellungen → System → Neustart*).
+
+### Home Assistant vor 2026.11
+
+1. Klicke auf den Button oben oder öffne **HACS** und suche nach
+   "3D House Viewer". Falls der Eintrag fehlt: **⋮**-Menü →
+   **Benutzerdefinierte Repositories**, trage
    `https://github.com/benchieb-debug/3D-House-Viewer` ein, wähle den Typ
-   **Integration** und klicke auf **Hinzufügen**. Suche danach in HACS nach
-   "3D House Viewer".
+   **Integration** und klicke auf **Hinzufügen**.
 2. Klicke auf **Herunterladen** (ältere HACS-Versionen nennen es *Installieren*)
    und bestätige.
-3. **Starte Home Assistant neu** (*Einstellungen → System → Neustart*).
+3. **Starte Home Assistant neu**.
 
 ### Manuelle Installation
 

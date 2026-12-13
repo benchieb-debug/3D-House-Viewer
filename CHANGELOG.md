@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5
+
+- Marketplace-kompatibel, mit Home Assistant 2026.11 geprüft; Doku und Workflows aktualisiert.
+
 ## 0.1.4
 
 - three.js (r160) with `STLLoader` and `OrbitControls` is now bundled in `www/vendor/` instead of being loaded from the esm.sh CDN. The panel works without internet access and no longer runs code from a third-party host.
